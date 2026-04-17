@@ -1,0 +1,81 @@
+
+<!-- 1.Diseñar una página web (hoja de vida personal) con HTML, usando lo aprendido 
+ en CSS, aplicando incluyendo el uso de contenedores (<DIV>):
+–  Datos personales con foto
+–  Estudios Realizados
+–  Experiencia Laboral
+–  Capacitaciones
+–  Referencias personales(Tabla con columnas Nombre, Cargo/Profesión, 
+Teléfono, correo electrónico), mínimo 3 referencias.-->
+
+<!DOCTYPE html>
+<html lang="es"> 
+<head>  
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Hoja de Vida</title>
+</head>
+<body>
+    <div class="container">
+        <div>
+            <h1>Datos Personales</h1>
+            <img src="FOTOCARNET.jpeg" alt="Foto Personal" width="150">
+            <p>Nombre: Nilo Ivan Aragundi Martinez</p>
+            <p>Edad: 20 años</p>
+            <p>Correo Electrónico: nilo.aragundi@email.com</p>
+        </div>
+    </div>
+
+    <div>
+        <h2>Estudios Realizados</h2>
+        <ul>
+            <li>Ingeniería en Software - Universidad Laica Eloy Alfaro de Manabi</li>
+            <li>Curso de Programación Web - Platzi</li>
+        </ul>
+    </div>
+    <div>
+        <h2>Experiencia Laboral</h2>
+        <ul>
+            <li>Desarrollador Web freelancer (2025-2026)</li>
+            <li>Desarrollador del software SIPU (Sistema de Inscripción y Postulación Universitaria)(2025)</li>
+        </ul>
+    </div>
+    <div>
+        <h2>Capacitaciones</h2>
+        <ul>
+            <li>Certificación en html - Coursera</li>
+            <li>Curso de frontend - Udemy</li>
+        </ul>
+    </div>
+    <div>
+        <h2>Referencias Personales</h2>
+        <table>
+            <tr>
+                <th>Nombre</th>
+                <th>Cargo/Profesión</th>
+                <th>Teléfono</th>
+                <th>Correo Electrónico</th>
+            </tr>
+            <tr>
+                <td>Juan Castro</td>
+                <td>Desarrollador Web</td>
+                <td>0987654321</td>
+                <td>juan.castro@email.com</td>
+            </tr>
+            <tr>
+                <td>German Frias</td>
+                <td>Project Manager</td>
+                <td>0987654322</td>
+                <td>german.frias@email.com</td>
+            </tr>
+            <tr>
+                <td>Nikolai Molina</td>
+                <td>Diseñador frontend</td>
+                <td>0987654323</td>
+                <td>nikolai.molina@email.com</td>
+            </tr>
+        </table>
+
+
